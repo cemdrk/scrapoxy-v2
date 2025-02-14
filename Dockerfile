@@ -8,7 +8,7 @@ FROM mhart/alpine-node:latest
 EXPOSE 8888 8889
 
 # Install Scrapoxy
-RUN npm install -g scrapoxy
+RUN npm install -g scrapoxy@3.1.1
 
 # Add configuration
 ADD tools/docker/config.js .
