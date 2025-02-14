@@ -35,6 +35,7 @@ module.exports = {
 
         scaling: {
             min: parseInt(process.env.INSTANCE_SCALING_MIN || '1'),
+            required: parseInt(process.env.INSTANCE_SCALING_REQUIRED || '1'),
             max: parseInt(process.env.INSTANCE_SCALING_MAX || '2'),
 
             downscaleDelay: parseInt(process.env.INSTANCE_SCALING_DOWNSCALEDELAY || '600000'),
